@@ -2,10 +2,19 @@
 //
 
 #include <iostream>
+#include<windows.h>
+
 
 int main()
-{
-    std::cout << "Hello World!\n";
+{   // 100回
+    for (int i = 0; i < 100; i++)
+    {
+        if (i % 2 == 0) // ２回に１回
+        {
+            std::cout << i << "回目：Hello" << std::endl;
+        }
+
+    }return  0;
 }
 
 // プログラムの実行: Ctrl + F5 または [デバッグ] > [デバッグなしで開始] メニュー
