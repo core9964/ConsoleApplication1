@@ -4,8 +4,12 @@
 #include <iostream>
 
 int main()
-{
-    std::cout << "Hello World!\n";
+{   // １０回繰り返す
+    for (int i = 0; i < 10; i++) 
+    {
+        std::cout << "Hello World!\n";
+    }
+    return 0;
 }
 
 // プログラムの実行: Ctrl + F5 または [デバッグ] > [デバッグなしで開始] メニュー
