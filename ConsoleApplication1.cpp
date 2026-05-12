@@ -5,7 +5,27 @@
 
 int main()
 {
-    std::cout << "Hello World!\n";
+	// c++
+	auto forward = std::string("Hello World!");
+	auto reverse = forward;
+
+	std::reverse(reverse.begin(), reverse.end());
+
+
+
+	// ２回に１回
+	auto i = 10;
+
+	// 文字反転
+	while (i--) {
+		if (i & 1) {
+			std::cout << reverse << std::endl;
+		}
+		else {
+			std::cout << forward << std::endl;
+		}
+	}
+   
 }
 
 // プログラムの実行: Ctrl + F5 または [デバッグ] > [デバッグなしで開始] メニュー
